@@ -1,5 +1,5 @@
 {
- "bluesky_last_day": "2026-12-16",
+ "bluesky_last_day": "2026-12-17",
  "bluesky_posted": [
   "2026-10-20:cluster:DX",
   "2026-10-21:cluster:DX",
@@ -33,7 +33,8 @@
   "2026-12-03:cluster:RMIX",
   "2026-12-04:cluster:CWBC",
   "2026-12-15:cluster:MTDR",
-  "2026-12-16:cluster:MTDR"
+  "2026-12-16:cluster:MTDR",
+  "2026-12-17:cluster:FISI"
  ],
  "newsletter_weeks": [
   "2026-W43",
