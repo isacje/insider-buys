@@ -1,5 +1,5 @@
 {
- "bluesky_last_day": "2026-12-30",
+ "bluesky_last_day": "2026-12-31",
  "bluesky_posted": [
   "2026-10-20:cluster:DX",
   "2026-10-21:cluster:DX",
@@ -40,7 +40,8 @@
   "2026-12-22:cluster:MTDR",
   "2026-12-23:cluster:JUSH",
   "2026-12-28:cluster:XRN",
-  "2026-12-30:cluster:BORR"
+  "2026-12-30:cluster:BORR",
+  "2026-12-31:buy:NESR:2107083"
  ],
  "newsletter_weeks": [
   "2026-W43",
